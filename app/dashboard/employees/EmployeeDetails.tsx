@@ -3,8 +3,6 @@
 import Info from "@/app/components/Info";
 import { Employee } from "@/app/data/employee";
 import { useState } from "react";
-// import Info from "./components/Info";
-// import { Employee } from "@/data/employee";
 
 export default function EmployeeDetails({ employee }: { employee: Employee }) {
 

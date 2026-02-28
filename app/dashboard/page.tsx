@@ -1,6 +1,5 @@
 import ActionItems from "../components/ActionItems";
 import AttendanceCard from "../components/AttendanceCard";
-import DashboardLayout from "../components/DashboardLayout";
 import DepartmentDistribution from "../components/DepartmentDistribution";
 import HeadcountGrowthChart from "../components/HeadcountGrowthChart";
 import StatCard from "../components/StatCard";

@@ -2,7 +2,6 @@
 
 import { employees } from "@/app/data/employee";
 import { useRouter } from "next/navigation";
-// import { employees } from "@/data/employee";
 
 export default function EmployeesTable() {
 
